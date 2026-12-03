@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product and Service Cards</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background-color: #f2f4f7;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: #263238;
+        }
+
+        .card-container {
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            width: 280px;
+            height: 300px;
+            margin: 15px;
+            padding: 20px;
+            border: 2px solid #cfd8dc;
+            border-radius: 8px;
+            background-color: white;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .card h2 {
+            color: #1565c0;
+        }
+
+        .price {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            background-color: #1565c0;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Our Products and Services</h1>
+
+    <div class="card-container">
+        <div class="card">
+            <h2>Wireless Headphones</h2>
+            <p>Comfortable headphones with clear sound for everyday use.</p>
+            <p class="price">Price: Rs. 40</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Computer Repair</h2>
+            <p>Simple computer checks and repair help for your device.</p>
+            <p class="price">Starting at Rs. 25</p>
+            <button>Learn More</button>
+        </div>
+    </div>
+</body>
+
+</html>

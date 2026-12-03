@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cozy Library</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #b16d7e;
+            color: #9d0a1e;
+        }
+
+        header,
+        main,
+        footer {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            margin-left: 15px;
+            color: #76242b;
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        h1 {
+            color: #632d30;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 16px;
+            background: #ef3756;
+            color: white;
+            text-decoration: none;
+        }
+
+        .cards {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 20px;
+            background: white;
+            border: 1px solid #cc4545;
+        }
+
+        footer {
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+
+            header,
+            .cards {
+                display: block;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 10px 10px 0 0;
+            }
+
+            .card {
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <strong>MY COZY LIBRARY</strong>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#ideas">Ideas</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Make room for a cute library.</h1>
+            <p>New books for your reading nook.</p>
+            <a class="button" href="#ideas">Explore Ideas</a>
+        </section>
+
+        <section id="ideas">
+            <h2>Easy Library Ideas</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Choose a book</h3>
+                    <p>Pick a book that suits your interests and reading level.</p>
+                </div>
+                <div class="card">
+                    <h3>Find a cozy spot</h3>
+                    <p>Place your book in a comfortable reading nook.</p>
+                </div>
+                <div class="card">
+                    <h3>Set a reading goal</h3>
+                    <p>Decide how many pages or chapters you want to read each day.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>A library can start with just one favorite book.</p>
+        </section>
+    </main>
+
+    <footer>Made for book lovers</footer>
+</body>
+
+</html>

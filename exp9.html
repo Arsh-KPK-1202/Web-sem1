@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+</head>
+<body bgcolor="f4f6f9">
+
+<header>
+    <h1 align="center"><font color="darkblue"><mark><b><i>Student Portal</i></b></mark></font></h1>
+    <nav>
+        <a href="#home"><b>Home</b></a> |
+        <a href="#courses"><b>Courses</b></a> |
+        <a href="#formSec"><b>Request Form</b></a>
+    </nav>
+</header>
+<hr>
+
+<aside>
+    <h3><font color="navy"><mark><b>Menu</b></mark></font></h3>
+    <ul>
+        <li><a href="#home">Overview</a></li>
+        <li><a href="#courses">Subjects</a></li>
+        <li><a href="#formSec">Help Form</a></li>
+    </ul>
+</aside>
+<hr>
+
+<main>
+    <section id="home">
+        <h2><font color="darkgreen"><mark><b><i>Welcome</i></b></mark></font></h2>
+        <p>Attendance: <b>88%</b> | Semester: <i>1</i></p>
+        <p><mark><b>Status:</b></mark> <i>Portal active and ready for student tasks.</i></p>
+        <a href="#courses"><button type="button">Go to Courses</button></a>
+    </section>
+
+    <section id="courses">
+        <h2><font color="maroon"><mark><b><i>Courses</i></b></mark></font></h2>
+        <ul>
+            <li><b>26CSE0106</b> - <i>Internet &amp; Web Technologies</i></li>
+            <li><b>26CSE0102</b> - <i>Programming in C</i></li>
+        </ul>
+        <p><mark><b>Feedback Note:</b></mark> <i>Syllabus details are updated for the current term.</i></p>
+        <a href="#formSec"><button type="button">Ask a Query</button></a>
+    </section>
+
+    <section id="formSec">
+        <h2><font color="purple"><mark><b><i>Student Form</i></b></mark></font></h2>
+        <form action="#feedback" method="get">
+            <label for="name"><b>Name:</b></label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="type"><b>Type:</b></label><br>
+            <select id="type" name="type" required>
+                <option value="">-- Select --</option>
+                <option value="Duty Leave">Duty Leave</option>
+                <option value="Query">Query</option>
+            </select><br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Clear</button>
+        </form>
+
+        <p id="feedback"><mark><b>Form Feedback:</b></mark> <i>Fill in Name and Type and click Submit to record your request.</i></p>
+    </section>
+</main>
+
+<hr>
+<footer><b><i>Student Portal</i></b> &copy; 2026</footer>
+
+</body>
+</html>

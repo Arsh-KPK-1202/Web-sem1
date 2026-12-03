@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Accessible College Page</title>
+</head>
+<body bgcolor="f4f6f9">
+
+<header>
+    <table width="100%" bgcolor="navy" border="2" cellpadding="10">
+        <tr>
+            <td>
+                <h1 align="center"><font color="white"><mark><b><i>Student Portal</i></b></mark></font></h1>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <nav aria-label="Primary Navigation">
+        <a href="#home"><b>Home</b></a> |
+        <a href="#courses"><b>Courses</b></a> |
+        <a href="#formSec"><b>Request Form</b></a>
+    </nav>
+</header>
+<hr>
+
+<aside aria-label="Quick Menu">
+    <table bgcolor="lightcyan" border="1" cellpadding="6">
+        <tr>
+            <td>
+                <h3><font color="darkblue"><mark><b>Menu</b></mark></font></h3>
+            </td>
+        </tr>
+    </table>
+    <ul>
+        <li><a href="#home">Student Overview</a></li>
+        <li><a href="#courses">Enrolled Subjects</a></li>
+        <li><a href="#formSec">Submit Leave or Query</a></li>
+    </ul>
+</aside>
+<hr>
+
+<main>
+    <section id="home" aria-labelledby="home-heading">
+        <table width="100%" bgcolor="honeydew" border="1" cellpadding="8">
+            <tr>
+                <td>
+                    <h2 id="home-heading"><font color="darkgreen"><mark><b><i>Welcome</i></b></mark></font></h2>
+                </td>
+            </tr>
+        </table>
+        <br>
+        <img src="campus-banner.jpg" alt="Students studying together on the college campus" width="320" height="180">
+        <p>Attendance: <b>88%</b> | Semester: <i>1</i></p>
+        <p><mark><b>Status:</b></mark> <i>Portal active and ready for student tasks.</i></p>
+        <a href="#courses"><button type="button">Go to Courses Section</button></a>
+    </section>
+    <br>
+
+    <section id="courses" aria-labelledby="courses-heading">
+        <table width="100%" bgcolor="mistyrose" border="1" cellpadding="8">
+            <tr>
+                <td>
+                    <h2 id="courses-heading"><font color="maroon"><mark><b><i>Courses</i></b></mark></font></h2>
+                </td>
+            </tr>
+        </table>
+        <ul>
+            <li><b>26CSE0106</b> - <i>Internet &amp; Web Technologies</i>[cite: 4]</li>
+            <li><b>26CSE0102</b> - <i>Programming in C</i></li>
+        </ul>
+        <p><mark><b>Feedback Note:</b></mark> <i>Syllabus details are updated for the current term.</i></p>
+        <a href="#formSec"><button type="button">Go to Request Form</button></a>
+    </section>
+    <br>
+
+    <section id="formSec" aria-labelledby="form-heading">
+        <table width="100%" bgcolor="lavender" border="1" cellpadding="8">
+            <tr>
+                <td>
+                    <h2 id="form-heading"><font color="purple"><mark><b><i>Student Request Form</i></b></mark></font></h2>
+                </td>
+            </tr>
+        </table>
+        <br>
+        <form action="#feedback" method="get">
+            <fieldset>
+                <legend><b>Student Details</b></legend>
+
+                <label for="student-name"><b>Full Name:</b></label><br>
+                <input type="text" id="student-name" name="student-name" placeholder="Enter your full name" required><br><br>
+
+                <label for="request-type"><b>Request Type:</b></label><br>
+                <select id="request-type" name="request-type" required>
+                    <option value="">-- Choose a request type --</option>
+                    <option value="Duty Leave">Duty Leave</option>
+                    <option value="Query">Academic Query</option>
+                </select><br><br>
+
+                <label for="request-details"><b>Message Details:</b></label><br>
+                <textarea id="request-details" name="request-details" rows="3" cols="35" placeholder="Write dates or question details" required></textarea><br><br>
+
+                <button type="submit">Submit Request</button>
+                <button type="reset">Clear Form</button>
+            </fieldset>
+        </form>
+
+        <p id="feedback" role="status"><mark><b>Form Feedback:</b></mark> <i>Fill in all required fields and select Submit Request to record your form.</i></p>
+    </section>
+</main>
+
+<hr>
+<footer>
+    <p><b><i>Student Portal</i></b> &copy; 2026 | <a href="#home">Back to Top</a></p>
+</footer>
+
+</body>
+</html>
