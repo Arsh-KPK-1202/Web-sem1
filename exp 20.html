@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practical 20 | Debugging a College Webpage</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <p class="eyebrow">Debugging exercise · corrected version</p>
+    <h1>College information page</h1>
+    <p>This corrected sample demonstrates working links, aligned content and valid structure.</p>
+  </header>
+  <main>
+    <section class="info-panel">
+      <h2>Explore Chitkara University</h2>
+      <p>Use the official site for current information about programmes and campus life.</p>
+      <a class="button" href="https://www.chitkara.edu.in/" target="_blank" rel="noopener noreferrer">Visit the official
+        website</a>
+    </section>
+    <section>
+      <h2>Example findings and fixes</h2>
+      <ul>
+        <li><strong>Misaligned content:</strong> inspect the layout rules, then use a consistent container and
+          responsive spacing.</li>
+        <li><strong>Link goes nowhere:</strong> inspect the anchor's <code>href</code> and replace the placeholder with
+          a valid destination.</li>
+        <li><strong>Invalid markup:</strong> inspect element nesting and headings, then correct the document structure.
+        </li>
+        <li><strong>Style does not apply:</strong> check the stylesheet request, file path and overridden declarations.
+        </li>
+      </ul>
+      <h2>Debugging checklist</h2>
+      <ol>
+        <li>Inspect the browser console for parsing errors and failed resources.</li>
+        <li>Use the Elements panel to inspect nesting, labels and link targets.</li>
+        <li>Use the Styles panel to find overridden or invalid CSS declarations.</li>
+        <li>Check each link and resize the viewport before recording the fix.</li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <p>Only corrected code is included here; use Developer Tools to practice diagnosing a separate faulty draft.</p>
+  </footer>
+</body>
+
+</html>

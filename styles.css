@@ -1,0 +1,125 @@
+:root {
+  --ink: #24364b;
+  --blue: #163f69;
+  --pale: #f2f6fa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  top: -4rem;
+  left: 1rem;
+  padding: 0.6rem 0.9rem;
+  color: #fff;
+  background: #102f50;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.portfolio-nav {
+  background: var(--blue);
+}
+
+.hero-section {
+  color: #fff;
+  background: linear-gradient(120deg, #163f69, #2f648d);
+}
+
+.hero-section .eyebrow {
+  color: #d7e7f5;
+}
+
+.eyebrow {
+  margin-bottom: 0.35rem;
+  color: #516d89;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.student-id {
+  color: #e2edf6;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 22rem;
+  border-radius: 0.8rem;
+  object-fit: cover;
+}
+
+.section-title {
+  color: var(--blue);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+}
+
+.campus-image {
+  width: 100%;
+  min-height: 12rem;
+  border-radius: 0.7rem;
+  object-fit: cover;
+}
+
+.subjects-section {
+  background: var(--pale);
+}
+
+.subject-card {
+  padding: 1.2rem;
+  border: 1px solid #dbe3eb;
+  border-radius: 0.65rem;
+  background: #fff;
+}
+
+.subject-card h3 {
+  color: var(--blue);
+  font-size: 1.3rem;
+}
+
+.subject-card p {
+  margin-bottom: 0;
+}
+
+.interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.interest-list li {
+  padding: 0.4rem 0.7rem;
+  border-radius: 2rem;
+  background: var(--pale);
+}
+
+.portfolio-footer {
+  color: #fff;
+  background: #163f69;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #e08b22;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

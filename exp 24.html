@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="A responsive student portfolio mini-project by Arsh Koutabh Dhiman, featuring HTML5, CSS3 and Bootstrap.">
+  <meta name="author" content="Arsh Koutabh Dhiman">
+  <title>Arsh Koutabh Dhiman | Student Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark portfolio-nav">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#home">Arsh K. Dhiman</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav"
+        aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portfolioNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#subjects">Subjects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#interests">Interests</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <section class="hero-section" id="home">
+      <div class="container py-5">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <p class="eyebrow">First-year student · Chitkara University, Punjab</p>
+            <h1 class="display-4 fw-bold">Learning how the web works.</h1>
+            <p class="lead">I'm Arsh Koutabh Dhiman, a Semester 1 student exploring programming, computer science and
+              web technologies.</p>
+            <p class="student-id">Roll number 261091042</p>
+            <a class="btn btn-light" href="#subjects">Explore my subjects</a>
+          </div>
+          <div class="col-12 col-lg-5">
+            <img class="img-fluid hero-image"
+              src="https://www.chitkara.edu.in/wp-content/uploads/2024/12/overview-banner.jpg"
+              alt="Students gathered outside the Chitkara University building" width="1915" height="650"
+              fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container py-5" id="about">
+      <div class="row g-4">
+        <div class="col-12 col-lg-8">
+          <p class="eyebrow">About me</p>
+          <h2 class="section-title">Curious by nature, learning one project at a time.</h2>
+          <p>I enjoy karate, solving Rubik's Cubes, gaming and listening to music. I am interested in cybersecurity and
+            hope to learn ethical red teaming and penetration testing in authorized environments.</p>
+        </div>
+        <div class="col-12 col-lg-4">
+          <img class="img-fluid campus-image"
+            src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2025/home-page/slider/Banner-1.webp"
+            alt="Students attending a class at Chitkara University" width="1200" height="600" loading="lazy"
+            decoding="async">
+        </div>
+      </div>
+    </section>
+    <section class="subjects-section py-5" id="subjects">
+      <div class="container">
+        <p class="eyebrow">Semester 1</p>
+        <h2 class="section-title">My subjects</h2>
+        <div class="row g-3 mt-2">
+          <article class="col-12 col-sm-6 col-xl-3">
+            <div class="subject-card h-100">
+              <h3>SPC</h3>
+              <p>Structure Programming in C</p>
+            </div>
+          </article>
+          <article class="col-12 col-sm-6 col-xl-3">
+            <div class="subject-card h-100">
+              <h3>FCS</h3>
+              <p>Fundamental in Computer Science</p>
+            </div>
+          </article>
+          <article class="col-12 col-sm-6 col-xl-3">
+            <div class="subject-card h-100">
+              <h3>IWT</h3>
+              <p>Introduction to Web Technologies</p>
+            </div>
+          </article>
+          <article class="col-12 col-sm-6 col-xl-3">
+            <div class="subject-card h-100">
+              <h3>LAC</h3>
+              <p>Linear Algebra and Calculus</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="container py-5" id="interests">
+      <p class="eyebrow">Outside class</p>
+      <h2 class="section-title">Interests</h2>
+      <ul class="interest-list">
+        <li>Karate</li>
+        <li>Rubik's Cube solving</li>
+        <li>Gaming</li>
+        <li>Listening to music</li>
+        <li>Cybersecurity learning in authorized environments</li>
+      </ul>
+      <a href="https://www.chitkara.edu.in/" target="_blank" rel="noopener noreferrer">Visit Chitkara University's
+        official website</a>
+    </section>
+    <section class="project-checks py-5">
+      <div class="container">
+        <p class="eyebrow">Project finish</p>
+        <h2 class="section-title">Test, optimize and publish</h2>
+        <ul>
+          <li>Check the page at mobile, tablet and desktop widths.</li>
+          <li>Review keyboard navigation, image alternatives and browser console.</li>
+          <li>Use optimized remote images and lazy-load below-the-fold content.</li>
+          <li>Publish the static files using the <a href="../practical-22/index.html">GitHub Pages steps in Practical
+              22</a>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer py-4">
+    <div class="container">
+      <p class="mb-1">Arsh Koutabh Dhiman · Roll no. 261091042</p>
+      <p class="mb-0">Student portfolio project · HTML5, CSS3 and Bootstrap</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
